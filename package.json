@@ -1,0 +1,9 @@
+{
+  "name": "github-pipelines",
+  "version": "1.0.0",
+  "description": "CICD Pipeline Demo",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  }
+}
